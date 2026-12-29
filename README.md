@@ -4,12 +4,12 @@
 
 | 课 | 内容 |
 | --- | --- |
-| [01-c-basics](01-c-basics/README.md) | 程序、变量、输入输出 |
+| [01-c-basics](01-c-basics/README.md) | 类型、指针、数组 |
 
 ## 编译和运行
 
 ```bash
-clang -std=c17 -Wall -Wextra 01-c-basics/01_hello.c -o hello && ./hello
+clang -std=c17 -Wall -Wextra -g -fsanitize=address,undefined 01-c-basics/01_types.c -o main && ./main
 ```
 
 ## 每天提交
@@ -21,7 +21,7 @@ git add .
 ```
 
 ```bash
-git commit -m "完成练习 2：求平均值"
+git commit -m "完成 ex1：用输出参数返回最小值和最大值"
 ```
 
 ```bash
